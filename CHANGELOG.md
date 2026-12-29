@@ -1,8 +1,7 @@
 # Changelog
 
-## [6.0.1](https://github.com/roadrunner-server/send/compare/v6.0.0...v6.0.1) (2026-12-29)
+## 6.0.1 (2026-12-29)
 
+### 🎯 Core
 
-### Miscellaneous Chores
-
-* **release:** prepare v6.0.1 release ([32d25a9](https://github.com/roadrunner-server/send/commit/32d25a91d37e3a192eae24536648a15a6d1320e0))
+- 📦 **Dependencies and tooling**: Update `github.com/roadrunner-server/context` to `v1.4.0`, OpenTelemetry packages to `v1.48.0`, `go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp` to `v0.73.0`, the Go toolchain to `go1.27.5`, and add `release-please` automation.
